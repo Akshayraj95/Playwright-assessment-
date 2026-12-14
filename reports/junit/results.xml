@@ -1,0 +1,92 @@
+<testsuites id="" name="" tests="18" failures="0" skipped="0" errors="0" time="137.59071000000003">
+<testsuite name="setup\auth.setup.ts" timestamp="2026-12-14T10:24:22.772Z" hostname="setup" tests="1" failures="0" skipped="0" time="10.693" errors="0">
+<testcase name="authenticate as admin" classname="setup\auth.setup.ts" time="10.693">
+<system-out>
+<![CDATA[[2026-12-14T10:24:26.806Z] [INFO] Authenticating admin on qa (https://opensource-demo.orangehrmlive.com/web/index.php/)
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="auth\login.spec.ts" timestamp="2026-12-14T10:24:22.772Z" hostname="chromium" tests="7" failures="0" skipped="0" time="63.621" errors="0">
+<testcase name="Authentication › admin can log in with valid credentials" classname="auth\login.spec.ts" time="12.288">
+</testcase>
+<testcase name="Authentication › admin sees every administrative module" classname="auth\login.spec.ts" time="12.443">
+</testcase>
+<testcase name="Authentication › login fails with an invalid password" classname="auth\login.spec.ts" time="7.872">
+</testcase>
+<testcase name="Authentication › login fails for an unknown user" classname="auth\login.spec.ts" time="7.578">
+</testcase>
+<testcase name="Authentication › empty credentials show required-field errors" classname="auth\login.spec.ts" time="6.198">
+</testcase>
+<testcase name="Authentication › logout ends the session" classname="auth\login.spec.ts" time="11.189">
+</testcase>
+<testcase name="Authentication › protected pages redirect to login when not authenticated" classname="auth\login.spec.ts" time="6.053">
+</testcase>
+</testsuite>
+<testsuite name="employee\employee-lifecycle.spec.ts" timestamp="2026-12-14T10:24:22.772Z" hostname="chromium" tests="10" failures="0" skipped="0" time="87.184" errors="0">
+<testcase name="Employee lifecycle › admin creates an employee with login credentials" classname="employee\employee-lifecycle.spec.ts" time="11.383">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[[2026-12-14T10:25:11.008Z] [INFO] Lifecycle employee: QA91098814 / qa.anika.91098814
+]]>
+</system-out>
+</testcase>
+<testcase name="Employee lifecycle › new employee is listed in PIM with the entered details" classname="employee\employee-lifecycle.spec.ts" time="7.169">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+</testcase>
+<testcase name="Employee lifecycle › system user is created with the ESS role" classname="employee\employee-lifecycle.spec.ts" time="6.061">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+</testcase>
+<testcase name="Employee lifecycle › as the ESS user › ESS user sees only self-service modules" classname="employee\employee-lifecycle.spec.ts" time="7.145">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+</testcase>
+<testcase name="Employee lifecycle › as the ESS user › ESS user can view own record under My Info" classname="employee\employee-lifecycle.spec.ts" time="9.151">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+</testcase>
+<testcase name="Employee lifecycle › admin updates the employee personal details" classname="employee\employee-lifecycle.spec.ts" time="11.792">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+</testcase>
+<testcase name="Employee lifecycle › admin promotes the user to the Admin role" classname="employee\employee-lifecycle.spec.ts" time="12.79">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+</testcase>
+<testcase name="Employee lifecycle › as the promoted user › promoted user now has administrative modules" classname="employee\employee-lifecycle.spec.ts" time="8.909">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+</testcase>
+<testcase name="Employee lifecycle › admin deletes the employee" classname="employee\employee-lifecycle.spec.ts" time="6.823">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+</testcase>
+<testcase name="Employee lifecycle › after deletion › deleted employee can no longer log in" classname="employee\employee-lifecycle.spec.ts" time="5.961">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+</testcase>
+</testsuite>
+</testsuites>

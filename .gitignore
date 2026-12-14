@@ -1,0 +1,12 @@
+node_modules/
+
+# Saved login sessions (contain cookies) - never commit
+.auth/
+
+# Per-run scratch output; failure evidence is uploaded by CI instead
+test-results/
+playwright-report/
+blob-report/
+*.log
+
+# NOTE: reports/, dist/ and artifacts/ are committed on purpose as assessment deliverables.

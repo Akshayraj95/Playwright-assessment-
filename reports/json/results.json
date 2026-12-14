@@ -1,0 +1,1145 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "D:\\Playwright Assessment\\Playwright assesment\\node_modules\\@playwright\\test\\cli.js",
+      "test"
+    ],
+    "configFile": "D:\\Playwright Assessment\\Playwright assesment\\playwright.config.ts",
+    "rootDir": "D:/Playwright Assessment/Playwright assesment/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "environment": "qa",
+      "baseURL": "https://opensource-demo.orangehrmlive.com/web/index.php/",
+      "actualWorkers": 2
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/Playwright Assessment/Playwright assesment/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "environment": "qa",
+          "baseURL": "https://opensource-demo.orangehrmlive.com/web/index.php/",
+          "actualWorkers": 2
+        },
+        "id": "setup",
+        "name": "setup",
+        "testDir": "D:/Playwright Assessment/Playwright assesment/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "/.*\\.setup\\.ts/"
+        ],
+        "timeout": 120000
+      },
+      {
+        "outputDir": "D:/Playwright Assessment/Playwright assesment/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "environment": "qa",
+          "baseURL": "https://opensource-demo.orangehrmlive.com/web/index.php/",
+          "actualWorkers": 2
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "D:/Playwright Assessment/Playwright assesment/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 120000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\Playwright Assessment\\Playwright assesment\\test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "environment": "qa",
+          "baseURL": "https://opensource-demo.orangehrmlive.com/web/index.php/",
+          "actualWorkers": 2
+        },
+        "name": "setup",
+        "testDir": "D:\\Playwright Assessment\\Playwright assesment\\tests",
+        "snapshotDir": "D:\\Playwright Assessment\\Playwright assesment\\tests",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 120000,
+        "use": {
+          "baseURL": "https://opensource-demo.orangehrmlive.com/web/index.php/",
+          "headless": true,
+          "launchOptions": {
+            "slowMo": 0
+          },
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "actionTimeout": 15000,
+          "navigationTimeout": 45000,
+          "screenshot": "only-on-failure",
+          "video": "retain-on-failure",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "setup"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\Playwright Assessment\\Playwright assesment\\test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "environment": "qa",
+          "baseURL": "https://opensource-demo.orangehrmlive.com/web/index.php/",
+          "actualWorkers": 2
+        },
+        "name": "chromium",
+        "testDir": "D:\\Playwright Assessment\\Playwright assesment\\tests",
+        "snapshotDir": "D:\\Playwright Assessment\\Playwright assesment\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 120000,
+        "use": {
+          "baseURL": "https://opensource-demo.orangehrmlive.com/web/index.php/",
+          "headless": true,
+          "launchOptions": {
+            "slowMo": 0
+          },
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "actionTimeout": 15000,
+          "navigationTimeout": 45000,
+          "screenshot": "only-on-failure",
+          "video": "retain-on-failure",
+          "trace": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.8195.19 Safari/537.36",
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "storageState": "D:\\Playwright Assessment\\Playwright assesment\\.auth\\admin.qa.json"
+        },
+        "dependencies": [
+          "setup"
+        ],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "reports/html-report",
+          "open": "never"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "reports/junit/results.xml"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/json/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 2,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "setup\\auth.setup.ts",
+      "file": "setup/auth.setup.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "authenticate as admin",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "setup",
+              "projectName": "setup",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10693,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "[2026-12-14T10:24:26.806Z] [INFO] Authenticating admin on qa (https://opensource-demo.orangehrmlive.com/web/index.php/)\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-14T10:24:23.606Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e717b06d8d484d1cd946-1b0acd6caf392142eb6b",
+          "file": "setup/auth.setup.ts",
+          "line": 11,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "auth\\login.spec.ts",
+      "file": "auth/login.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Authentication",
+          "file": "auth/login.spec.ts",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "admin can log in with valid credentials",
+              "ok": true,
+              "tags": [
+                "auth",
+                "smoke",
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 12288,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T10:24:38.961Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "231ca1f0f4db3e4958c3-76d52001f1dd66b611cd",
+              "file": "auth/login.spec.ts",
+              "line": 12,
+              "column": 3
+            },
+            {
+              "title": "admin sees every administrative module",
+              "ok": true,
+              "tags": [
+                "auth",
+                "rbac",
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 12443,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T10:24:38.971Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "231ca1f0f4db3e4958c3-bc784d4e8513369d8da1",
+              "file": "auth/login.spec.ts",
+              "line": 21,
+              "column": 3
+            },
+            {
+              "title": "login fails with an invalid password",
+              "ok": true,
+              "tags": [
+                "auth",
+                "regression",
+                "negative"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7872,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T10:24:51.848Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "231ca1f0f4db3e4958c3-0c0011e4e67b53d0acee",
+              "file": "auth/login.spec.ts",
+              "line": 30,
+              "column": 3
+            },
+            {
+              "title": "login fails for an unknown user",
+              "ok": true,
+              "tags": [
+                "auth",
+                "regression",
+                "negative"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 7578,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T10:24:51.934Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "231ca1f0f4db3e4958c3-e9611e191f2dba0947fc",
+              "file": "auth/login.spec.ts",
+              "line": 36,
+              "column": 3
+            },
+            {
+              "title": "empty credentials show required-field errors",
+              "ok": true,
+              "tags": [
+                "auth",
+                "regression",
+                "negative"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 6198,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T10:24:59.530Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "231ca1f0f4db3e4958c3-fcc3fa84803b1d98d4dc",
+              "file": "auth/login.spec.ts",
+              "line": 41,
+              "column": 3
+            },
+            {
+              "title": "logout ends the session",
+              "ok": true,
+              "tags": [
+                "auth",
+                "smoke",
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11189,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T10:24:59.737Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "231ca1f0f4db3e4958c3-4cef1187566d8b18eaea",
+              "file": "auth/login.spec.ts",
+              "line": 49,
+              "column": 3
+            },
+            {
+              "title": "protected pages redirect to login when not authenticated",
+              "ok": true,
+              "tags": [
+                "auth",
+                "regression",
+                "negative"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 6053,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T10:25:05.749Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "231ca1f0f4db3e4958c3-bd8d0d1b35f6ed769ec5",
+              "file": "auth/login.spec.ts",
+              "line": 59,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "employee\\employee-lifecycle.spec.ts",
+      "file": "employee/employee-lifecycle.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Employee lifecycle",
+          "file": "employee/employee-lifecycle.spec.ts",
+          "line": 16,
+          "column": 15,
+          "specs": [
+            {
+              "title": "admin creates an employee with login credentials",
+              "ok": true,
+              "tags": [
+                "employee",
+                "e2e",
+                "smoke"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "D:\\Playwright Assessment\\Playwright assesment\\tests\\employee\\employee-lifecycle.spec.ts",
+                        "line": 16,
+                        "column": 15
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11383,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[2026-12-14T10:25:11.008Z] [INFO] Lifecycle employee: QA91098814 / qa.anika.91098814\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T10:25:10.997Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "D:\\Playwright Assessment\\Playwright assesment\\tests\\employee\\employee-lifecycle.spec.ts",
+                            "line": 16,
+                            "column": 15
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91fc4fa5fba232600bf5-e818733cc7129c578693",
+              "file": "employee/employee-lifecycle.spec.ts",
+              "line": 32,
+              "column": 3
+            },
+            {
+              "title": "new employee is listed in PIM with the entered details",
+              "ok": true,
+              "tags": [
+                "employee",
+                "e2e",
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "D:\\Playwright Assessment\\Playwright assesment\\tests\\employee\\employee-lifecycle.spec.ts",
+                        "line": 16,
+                        "column": 15
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7169,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T10:25:22.406Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "D:\\Playwright Assessment\\Playwright assesment\\tests\\employee\\employee-lifecycle.spec.ts",
+                            "line": 16,
+                            "column": 15
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91fc4fa5fba232600bf5-c209bffdf74498193b17",
+              "file": "employee/employee-lifecycle.spec.ts",
+              "line": 38,
+              "column": 3
+            },
+            {
+              "title": "system user is created with the ESS role",
+              "ok": true,
+              "tags": [
+                "employee",
+                "e2e",
+                "rbac",
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "D:\\Playwright Assessment\\Playwright assesment\\tests\\employee\\employee-lifecycle.spec.ts",
+                        "line": 16,
+                        "column": 15
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6061,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T10:25:29.586Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "D:\\Playwright Assessment\\Playwright assesment\\tests\\employee\\employee-lifecycle.spec.ts",
+                            "line": 16,
+                            "column": 15
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91fc4fa5fba232600bf5-4ae93a777b7c2d2eab12",
+              "file": "employee/employee-lifecycle.spec.ts",
+              "line": 55,
+              "column": 3
+            },
+            {
+              "title": "admin updates the employee personal details",
+              "ok": true,
+              "tags": [
+                "employee",
+                "e2e",
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "D:\\Playwright Assessment\\Playwright assesment\\tests\\employee\\employee-lifecycle.spec.ts",
+                        "line": 16,
+                        "column": 15
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11792,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T10:25:51.984Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "D:\\Playwright Assessment\\Playwright assesment\\tests\\employee\\employee-lifecycle.spec.ts",
+                            "line": 16,
+                            "column": 15
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91fc4fa5fba232600bf5-46e779578f5a491b503a",
+              "file": "employee/employee-lifecycle.spec.ts",
+              "line": 96,
+              "column": 3
+            },
+            {
+              "title": "admin promotes the user to the Admin role",
+              "ok": true,
+              "tags": [
+                "employee",
+                "e2e",
+                "rbac",
+                "regression"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "D:\\Playwright Assessment\\Playwright assesment\\tests\\employee\\employee-lifecycle.spec.ts",
+                        "line": 16,
+                        "column": 15
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 12790,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T10:26:03.792Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "D:\\Playwright Assessment\\Playwright assesment\\tests\\employee\\employee-lifecycle.spec.ts",
+                            "line": 16,
+                            "column": 15
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91fc4fa5fba232600bf5-15656bfb19de653753ef",
+              "file": "employee/employee-lifecycle.spec.ts",
+              "line": 118,
+              "column": 3
+            },
+            {
+              "title": "admin deletes the employee",
+              "ok": true,
+              "tags": [
+                "employee",
+                "e2e",
+                "smoke"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "D:\\Playwright Assessment\\Playwright assesment\\tests\\employee\\employee-lifecycle.spec.ts",
+                        "line": 16,
+                        "column": 15
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6823,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T10:26:25.511Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "D:\\Playwright Assessment\\Playwright assesment\\tests\\employee\\employee-lifecycle.spec.ts",
+                            "line": 16,
+                            "column": 15
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "91fc4fa5fba232600bf5-b4324242c5f385cc924d",
+              "file": "employee/employee-lifecycle.spec.ts",
+              "line": 152,
+              "column": 3
+            }
+          ],
+          "suites": [
+            {
+              "title": "as the ESS user",
+              "file": "employee/employee-lifecycle.spec.ts",
+              "line": 63,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "ESS user sees only self-service modules",
+                  "ok": true,
+                  "tags": [
+                    "employee",
+                    "e2e",
+                    "rbac",
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 120000,
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "D:\\Playwright Assessment\\Playwright assesment\\tests\\employee\\employee-lifecycle.spec.ts",
+                            "line": 16,
+                            "column": 15
+                          }
+                        }
+                      ],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 7145,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-14T10:25:35.659Z",
+                          "annotations": [
+                            {
+                              "type": "serial",
+                              "location": {
+                                "file": "D:\\Playwright Assessment\\Playwright assesment\\tests\\employee\\employee-lifecycle.spec.ts",
+                                "line": 16,
+                                "column": 15
+                              }
+                            }
+                          ],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "91fc4fa5fba232600bf5-0466b46b5f23283812ba",
+                  "file": "employee/employee-lifecycle.spec.ts",
+                  "line": 66,
+                  "column": 5
+                },
+                {
+                  "title": "ESS user can view own record under My Info",
+                  "ok": true,
+                  "tags": [
+                    "employee",
+                    "e2e",
+                    "rbac",
+                    "regression"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 120000,
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "D:\\Playwright Assessment\\Playwright assesment\\tests\\employee\\employee-lifecycle.spec.ts",
+                            "line": 16,
+                            "column": 15
+                          }
+                        }
+                      ],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 9151,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-14T10:25:42.818Z",
+                          "annotations": [
+                            {
+                              "type": "serial",
+                              "location": {
+                                "file": "D:\\Playwright Assessment\\Playwright assesment\\tests\\employee\\employee-lifecycle.spec.ts",
+                                "line": 16,
+                                "column": 15
+                              }
+                            }
+                          ],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "91fc4fa5fba232600bf5-c4f2c7e59361fdfd4497",
+                  "file": "employee/employee-lifecycle.spec.ts",
+                  "line": 82,
+                  "column": 5
+                }
+              ]
+            },
+            {
+              "title": "as the promoted user",
+              "file": "employee/employee-lifecycle.spec.ts",
+              "line": 134,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "promoted user now has administrative modules",
+                  "ok": true,
+                  "tags": [
+                    "employee",
+                    "e2e",
+                    "rbac",
+                    "regression"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 120000,
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "D:\\Playwright Assessment\\Playwright assesment\\tests\\employee\\employee-lifecycle.spec.ts",
+                            "line": 16,
+                            "column": 15
+                          }
+                        }
+                      ],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 8909,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-14T10:26:16.593Z",
+                          "annotations": [
+                            {
+                              "type": "serial",
+                              "location": {
+                                "file": "D:\\Playwright Assessment\\Playwright assesment\\tests\\employee\\employee-lifecycle.spec.ts",
+                                "line": 16,
+                                "column": 15
+                              }
+                            }
+                          ],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "91fc4fa5fba232600bf5-c518cae5fbf497844396",
+                  "file": "employee/employee-lifecycle.spec.ts",
+                  "line": 137,
+                  "column": 5
+                }
+              ]
+            },
+            {
+              "title": "after deletion",
+              "file": "employee/employee-lifecycle.spec.ts",
+              "line": 161,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "deleted employee can no longer log in",
+                  "ok": true,
+                  "tags": [
+                    "employee",
+                    "e2e",
+                    "rbac",
+                    "negative",
+                    "regression"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 120000,
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "D:\\Playwright Assessment\\Playwright assesment\\tests\\employee\\employee-lifecycle.spec.ts",
+                            "line": 16,
+                            "column": 15
+                          }
+                        }
+                      ],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 5961,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-14T10:26:32.343Z",
+                          "annotations": [
+                            {
+                              "type": "serial",
+                              "location": {
+                                "file": "D:\\Playwright Assessment\\Playwright assesment\\tests\\employee\\employee-lifecycle.spec.ts",
+                                "line": 16,
+                                "column": 15
+                              }
+                            }
+                          ],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "91fc4fa5fba232600bf5-ac1c4f5a42bea807e84a",
+                  "file": "employee/employee-lifecycle.spec.ts",
+                  "line": 164,
+                  "column": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-14T10:24:22.289Z",
+    "duration": 137590.71000000002,
+    "expected": 18,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
